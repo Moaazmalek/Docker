@@ -1,0 +1,7 @@
+D:\CSharp\UdemyMicroservicesCourse\Docker\published\hello-docker.exe
+D:\CSharp\UdemyMicroservicesCourse\Docker\published\appsettings.Development.json
+D:\CSharp\UdemyMicroservicesCourse\Docker\published\appsettings.json
+D:\CSharp\UdemyMicroservicesCourse\Docker\published\hello-docker.dll
+D:\CSharp\UdemyMicroservicesCourse\Docker\published\hello-docker.deps.json
+D:\CSharp\UdemyMicroservicesCourse\Docker\published\hello-docker.runtimeconfig.json
+D:\CSharp\UdemyMicroservicesCourse\Docker\published\hello-docker.pdb
