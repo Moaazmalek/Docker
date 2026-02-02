@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("hello-docker")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1afe85f327ffc7888958aed7cfaf13106b4c750e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+55bc86183496d44700abba38330f66093954e69a")]
 [assembly: System.Reflection.AssemblyProductAttribute("hello-docker")]
 [assembly: System.Reflection.AssemblyTitleAttribute("hello-docker")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

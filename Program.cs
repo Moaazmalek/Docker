@@ -1,6 +1,6 @@
 var builder = WebApplication.CreateBuilder(args);
 var app = builder.Build();
 
-app.MapGet("/", () => "Hello Docker!");
+app.MapGet("/", () => "Hello Docker ^_^!");
 
 app.Run();
